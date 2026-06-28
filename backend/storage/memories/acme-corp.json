@@ -1,0 +1,116 @@
+{
+  "deal_id": "acme-corp",
+  "calls": [
+    {
+      "call_id": "call1",
+      "summary": "Budget and integration concerns are major blockers for Acme's evaluation of our solution.",
+      "objections": [
+        "Budget freeze above $80k",
+        "Integration effort will drag into Q2"
+      ],
+      "stakeholders": [
+        {
+          "name": "Sarah",
+          "role": null,
+          "sentiment": "neutral"
+        },
+        {
+          "name": "Mike",
+          "role": "RevOps",
+          "sentiment": null
+        },
+        {
+          "name": "CFO",
+          "role": "CFO",
+          "sentiment": null
+        }
+      ],
+      "competitors": [
+        "Gong"
+      ],
+      "commitments": [
+        {
+          "owner": "Rep",
+          "action": "Provide bundled pricing option and realistic implementation timeline",
+          "due_date": "Friday"
+        }
+      ],
+      "personal_details": [
+        "Sarah's daughter just started college"
+      ],
+      "sentiment": "neutral",
+      "next_step": "Provide bundled pricing option and realistic implementation timeline"
+    },
+    {
+      "call_id": "call2",
+      "summary": "Discussed bundled pricing and potential bundling of analytics module. Sarah's daughter started college this week.",
+      "objections": [
+        "Integration concerns",
+        "Budget freeze"
+      ],
+      "stakeholders": [
+        {
+          "name": "Sarah",
+          "role": "Decision Maker",
+          "sentiment": "neutral"
+        },
+        {
+          "name": "Mike",
+          "role": "Technical Lead",
+          "sentiment": "negative"
+        }
+      ],
+      "competitors": [
+        "Gong"
+      ],
+      "commitments": [
+        {
+          "owner": "Rep",
+          "action": "Bundling analytics options",
+          "due_date": "Next week"
+        }
+      ],
+      "personal_details": [
+        "Sarah's daughter just started college"
+      ],
+      "sentiment": "neutral",
+      "next_step": "Next week"
+    },
+    {
+      "call_id": "call3",
+      "summary": "Bundled deal with analytics module at no additional cost, 78k total, 22k in savings vs buying separately next year",
+      "objections": [
+        "Budget freeze",
+        "Integration concern",
+        "Cost comparison with Gong"
+      ],
+      "stakeholders": [
+        {
+          "name": "Sarah",
+          "role": "Decision Maker",
+          "sentiment": "positive"
+        }
+      ],
+      "competitors": [
+        "Gong"
+      ],
+      "commitments": [
+        {
+          "owner": "Rep",
+          "action": "Send bundle pricing in writing",
+          "due_date": null
+        },
+        {
+          "owner": "Sarah",
+          "action": "Take bundle pricing to CFO",
+          "due_date": "Monday"
+        }
+      ],
+      "personal_details": [
+        "Sarah's CFO hinted budget freeze might lift two weeks early"
+      ],
+      "sentiment": "positive",
+      "next_step": "Procurement review on Tuesday the 19th"
+    }
+  ]
+}

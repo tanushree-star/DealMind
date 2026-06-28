@@ -1,0 +1,290 @@
+{
+  "deal_id": "acme-corp",
+  "calls": [
+    {
+      "call_id": "call1",
+      "summary": "Budget and integration concerns are major blockers for Acme's evaluation, with a bundled pricing option and realistic implementation timeline being key for next steps.",
+      "objections": [
+        "Budget (above $80k may be hard to approve)",
+        "Integration effort (rollout may drag into Q2)"
+      ],
+      "stakeholders": [
+        {
+          "name": "Sarah",
+          "role": "Decision Maker",
+          "sentiment": "neutral"
+        },
+        {
+          "name": "Mike",
+          "role": "RevOps",
+          "sentiment": "neutral"
+        },
+        {
+          "name": "CFO",
+          "role": "Financial Decision Maker",
+          "sentiment": "neutral"
+        }
+      ],
+      "competitors": [
+        "Gong"
+      ],
+      "commitments": [
+        {
+          "owner": "Rep",
+          "action": "Provide bundled pricing option and realistic implementation timeline",
+          "due_date": "Friday"
+        }
+      ],
+      "personal_details": [
+        "Sarah's daughter just started college"
+      ],
+      "sentiment": "neutral",
+      "next_step": "Provide bundled pricing option and realistic implementation timeline by Friday"
+    },
+    {
+      "call_id": "call1",
+      "summary": "Budget and integration concerns are major blockers for Acme's evaluation of our solution.",
+      "objections": [
+        "Budget freeze above 80k this quarter",
+        "Integration effort will drag into Q2 and pull people off other priorities"
+      ],
+      "stakeholders": [
+        {
+          "name": "Sarah",
+          "role": null,
+          "sentiment": "neutral"
+        },
+        {
+          "name": "Mike",
+          "role": "RevOps",
+          "sentiment": null
+        },
+        {
+          "name": "CFO",
+          "role": "CFO",
+          "sentiment": null
+        }
+      ],
+      "competitors": [
+        "Gong"
+      ],
+      "commitments": [
+        {
+          "owner": "Rep",
+          "action": "Send bundled pricing option and realistic implementation timeline",
+          "due_date": "Friday"
+        }
+      ],
+      "personal_details": [
+        "Sarah's daughter just started college"
+      ],
+      "sentiment": "neutral",
+      "next_step": "Send bundled pricing option and realistic implementation timeline by Friday"
+    },
+    {
+      "call_id": "call1",
+      "summary": "Budget and integration concerns are major blockers for Acme's evaluation of our solution.",
+      "objections": [
+        "Budget freeze above $80k",
+        "Integration effort will drag into Q2"
+      ],
+      "stakeholders": [
+        {
+          "name": "Sarah",
+          "role": "Decision Maker",
+          "sentiment": "neutral"
+        }
+      ],
+      "competitors": [
+        "Gong"
+      ],
+      "commitments": [
+        {
+          "owner": "Rep",
+          "action": "Provide bundled pricing option and implementation timeline",
+          "due_date": "Friday"
+        }
+      ],
+      "personal_details": [
+        "Sarah's daughter just started college"
+      ],
+      "sentiment": "neutral",
+      "next_step": "Provide bundled pricing option and implementation timeline"
+    },
+    {
+      "call_id": "call1",
+      "summary": "Budget and integration concerns are major blockers for Acme's evaluation of our solution.",
+      "objections": [
+        "Budget (above 80k)",
+        "Integration effort (rollout into Q2)"
+      ],
+      "stakeholders": [
+        {
+          "name": "Sarah",
+          "role": "Decision Maker",
+          "sentiment": "neutral"
+        }
+      ],
+      "competitors": [
+        "Gong"
+      ],
+      "commitments": [
+        {
+          "owner": "Rep",
+          "action": "Send bundled pricing option and implementation timeline",
+          "due_date": "Friday"
+        }
+      ],
+      "personal_details": [
+        "Sarah's daughter just started college"
+      ],
+      "sentiment": "neutral",
+      "next_step": "Send bundled pricing option and implementation timeline by Friday"
+    },
+    {
+      "call_id": "call1",
+      "summary": "Budget and integration concerns are major blockers for Acme's evaluation.",
+      "objections": [
+        "Budget freeze above $80k",
+        "Integration effort will drag into Q2"
+      ],
+      "stakeholders": [
+        {
+          "name": "Sarah",
+          "role": "Decision Maker",
+          "sentiment": "neutral"
+        },
+        {
+          "name": "Mike",
+          "role": "RevOps",
+          "sentiment": "neutral"
+        },
+        {
+          "name": "CFO",
+          "role": "Financial Decision Maker",
+          "sentiment": "neutral"
+        }
+      ],
+      "competitors": [
+        "Gong"
+      ],
+      "commitments": [
+        {
+          "owner": "Rep",
+          "action": "Provide bundled pricing option and implementation timeline",
+          "due_date": "Friday"
+        }
+      ],
+      "personal_details": [
+        "Sarah's daughter just started college"
+      ],
+      "sentiment": "neutral",
+      "next_step": "Provide bundled pricing option and implementation timeline"
+    },
+    {
+      "call_id": "call1",
+      "summary": "Budget and integration effort are major blockers for Acme's evaluation of our solution.",
+      "objections": [
+        "Budget freeze above 80k this quarter",
+        "Integration effort will drag into Q2 and pull people off other priorities"
+      ],
+      "stakeholders": [
+        {
+          "name": "Sarah",
+          "role": "Decision Maker",
+          "sentiment": "neutral"
+        },
+        {
+          "name": "Mike",
+          "role": "RevOps",
+          "sentiment": "neutral"
+        },
+        {
+          "name": "CFO",
+          "role": "Financial Decision Maker",
+          "sentiment": "neutral"
+        }
+      ],
+      "competitors": [
+        "Gong"
+      ],
+      "commitments": [
+        {
+          "owner": "Rep",
+          "action": "Provide bundled pricing option and realistic implementation timeline",
+          "due_date": "Friday"
+        }
+      ],
+      "personal_details": [
+        "Sarah's daughter just started college"
+      ],
+      "sentiment": "neutral",
+      "next_step": "Provide bundled pricing option and realistic implementation timeline by Friday"
+    },
+    {
+      "call_id": "call1",
+      "summary": "Discussed bundled pricing, implementation support, and analytics module. Will revisit with bundled analytics options.",
+      "objections": [
+        "Integration concerns",
+        "Budget freeze"
+      ],
+      "stakeholders": [
+        {
+          "name": "Sarah",
+          "role": "Decision Maker",
+          "sentiment": "neutral"
+        },
+        {
+          "name": "Mike",
+          "role": "Technical Lead",
+          "sentiment": "negative"
+        }
+      ],
+      "competitors": [
+        "Gong"
+      ],
+      "commitments": [
+        {
+          "owner": "Rep",
+          "action": "Provide bundled analytics options",
+          "due_date": "Next week"
+        }
+      ],
+      "personal_details": [
+        "Sarah's daughter just started college"
+      ],
+      "sentiment": "neutral",
+      "next_step": "Follow-up with bundled analytics options"
+    },
+    {
+      "call_id": "call1",
+      "summary": "Budget and integration concerns are major blockers for the deal. Sarah is evaluating other vendors, including Gong.",
+      "objections": [
+        "Budget (above 80k is hard to get approved)",
+        "Integration effort (rollout may drag into Q2)"
+      ],
+      "stakeholders": [
+        {
+          "name": "Sarah",
+          "role": "Decision Maker",
+          "sentiment": "neutral"
+        }
+      ],
+      "competitors": [
+        "Gong"
+      ],
+      "commitments": [
+        {
+          "owner": "Rep",
+          "action": "Provide bundled pricing option and implementation timeline",
+          "due_date": "Friday"
+        }
+      ],
+      "personal_details": [
+        "Sarah's daughter just started college"
+      ],
+      "sentiment": "neutral",
+      "next_step": "Provide bundled pricing option and implementation timeline by Friday"
+    }
+  ]
+}

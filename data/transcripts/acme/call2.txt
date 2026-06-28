@@ -1,0 +1,13 @@
+Rep: Hi Sarah, hi Mike, thanks for joining. I sent the bundled pricing earlier this week, wanted to walk through it.
+Sarah: Yeah, we both took a look. Before we dig in, quick thing - my daughter just started college this week, so I'm running on about four hours of sleep. Bear with me.
+Rep: Ha, totally understand. Congrats. Mike, anything you want to flag upfront?
+Mike: Yeah, on the integration side, I'm still nervous about pulling our data team in. We've got a migration happening in parallel.
+Rep: Fair. The bundle we proposed actually includes implementation support to offload some of that.
+Sarah: That's helpful. The budget freeze is still in place though, so we can't move on anything above 80k until at least Q2.
+Mike: One question - does the analytics module come standard or is it an add-on?
+Rep: Currently an add-on. It's about 15k extra annually.
+Mike: That's actually the piece I care most about. If we could bundle that in, this gets a lot more interesting.
+Sarah: Agreed. If the freeze lifts early and we can get analytics bundled, this moves faster.
+Rep: Let me see what I can do on bundling analytics. I'll come back with options.
+Sarah: Great. Also, we're still doing a parallel eval with Gong - just being transparent.
+Rep: Appreciated. I'll get back to you next week.
