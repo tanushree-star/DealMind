@@ -1,3 +1,4 @@
+<<<<<<< HEAD
 # Environment files (VERY IMPORTANT)
 .env
 .env.example
@@ -9,3 +10,27 @@ node_modules/
 # Python cache
 __pycache__/
 *.pyc
+=======
+# Python
+backend/.venv/
+backend/__pycache__/
+backend/services/__pycache__/
+backend/storage/logs/
+backend/storage/memories/
+
+# Node
+frontend/node_modules/
+frontend/.next/
+
+# Env
+backend/.env
+frontend/.env.local
+
+# OS
+.DS_Store
+Thumbs.db
+
+# IDE
+.vscode/
+.idea/
+>>>>>>> 268888e21b2d6fba7689ea2af16c17f0ea66b9ca
