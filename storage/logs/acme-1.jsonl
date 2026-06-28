@@ -1,0 +1,7 @@
+{"timestamp": "2026-06-28T12:30:37.094102", "deal_id": "acme-1", "task_type": "followup_email", "model": "llama-3.1-8b-instant", "estimated_cost_usd": 0.018, "reason": "cheap model sufficient"}
+{"timestamp": "2026-06-28T12:30:39.312380", "deal_id": "acme-1", "task_type": "prep_doc", "model": "llama-3.3-70b-versatile", "estimated_cost_usd": 0.05, "reason": "call preparation"}
+{"timestamp": "2026-06-28T12:35:11.543216", "deal_id": "acme-1", "task_type": "extract", "model": "llama-3.1-8b-instant", "estimated_cost_usd": 0.002, "reason": "cheap structured extraction"}
+{"timestamp": "2026-06-28T12:37:24.420558", "deal_id": "acme-1", "task_type": "extract", "model": "llama-3.1-8b-instant", "estimated_cost_usd": 0.002, "reason": "cheap structured extraction"}
+{"timestamp": "2026-06-28T12:37:56.584259", "deal_id": "acme-1", "task_type": "extract", "model": "llama-3.1-8b-instant", "estimated_cost_usd": 0.002, "reason": "cheap structured extraction"}
+{"timestamp": "2026-06-28T12:38:44.634209", "deal_id": "acme-1", "task_type": "extract", "model": "llama-3.1-8b-instant", "estimated_cost_usd": 0.002, "reason": "cheap structured extraction"}
+{"timestamp": "2026-06-28T12:39:15.138914", "deal_id": "acme-1", "task_type": "extract", "model": "llama-3.1-8b-instant", "estimated_cost_usd": 0.002, "reason": "cheap structured extraction"}

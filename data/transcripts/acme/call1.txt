@@ -1,0 +1,12 @@
+Rep: Hey Sarah, thanks for making time today. I'd love to understand where Acme is in your evaluation.
+Sarah: Sure. Honestly, the biggest thing right now is budget. We had a freeze announced last week. Anything above 80k this quarter is going to be very hard to get approved.
+Rep: Got it. Is budget the main blocker, or is there more going on?
+Sarah: Integration effort is the other big one. Our ops team is worried that rollout will drag into Q2 and pull people off other priorities.
+Rep: Understood. Are you evaluating other vendors?
+Sarah: Yeah, we're also looking at Gong. They've been pretty aggressive on pricing.
+Rep: Who else is involved in the decision on your side?
+Sarah: Mike from RevOps and our CFO will both need to sign off.
+Rep: What would be most helpful from us for the next step?
+Sarah: If you can come back with a bundled pricing option and a realistic implementation timeline, that would help me make the case internally.
+Rep: We can do that. I'll send something over by Friday.
+Sarah: Perfect.

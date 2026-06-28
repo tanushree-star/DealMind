@@ -1,0 +1,13 @@
+Rep: Hey Sarah, thanks for the quick turnaround. I have good news on bundling.
+Sarah: Oh? Tell me.
+Rep: I got approval to bundle the analytics module at no additional cost if we sign in this quarter. That brings the total to 78k instead of 95k.
+Sarah: That's actually significant. That puts us under the 80k threshold.
+Rep: Right. And on Mike's integration concern, we can also include 20 hours of implementation support in the bundle.
+Sarah: Okay, that changes the math. Quick update on my side - the CFO hinted yesterday that the budget freeze might lift two weeks early if we can show committed savings for next year.
+Rep: That's great timing. The bundle as priced represents about 22k in savings vs buying analytics separately next year.
+Sarah: Send me that in writing. I want to take it to the CFO Monday.
+Rep: Will do. What about Gong?
+Sarah: Between us - they came in higher than expected and their analytics piece is weaker. You're ahead, but the CFO will still want to see two options on paper.
+Rep: Understood. I'll have everything in your inbox by Friday EOD. What's the next decision milestone?
+Sarah: Procurement review is Tuesday the 19th. If we're aligned by then, we can probably close before end of quarter.
+Rep: Perfect. Let's get this done.

@@ -1,0 +1,65 @@
+{
+  "deal_id": "acme-1",
+  "calls": [
+    {
+      "call_id": "call1",
+      "summary": "Budget and integration effort are major blockers for Acme's evaluation. Sarah is also evaluating Gong and needs a bundled pricing option and realistic implementation timeline to make the case internally.",
+      "objections": [
+        "Budget",
+        "Integration effort"
+      ],
+      "stakeholders": [
+        {
+          "name": "Sarah",
+          "role": null,
+          "sentiment": "neutral"
+        }
+      ],
+      "competitors": [
+        "Gong"
+      ],
+      "commitments": [
+        {
+          "owner": "Rep",
+          "action": "Send bundled pricing option and implementation timeline",
+          "due_date": "Friday"
+        }
+      ],
+      "personal_details": [
+        "Sarah's daughter just started college"
+      ],
+      "sentiment": "neutral",
+      "next_step": "Send bundled pricing option and implementation timeline"
+    },
+    {
+      "call_id": "call1",
+      "summary": "Budget and integration concerns are major blockers for Acme's evaluation.",
+      "objections": [
+        "Budget freeze above $80k",
+        "Integration effort will drag into Q2"
+      ],
+      "stakeholders": [
+        {
+          "name": "Sarah",
+          "role": "Decision Maker",
+          "sentiment": "neutral"
+        }
+      ],
+      "competitors": [
+        "Gong"
+      ],
+      "commitments": [
+        {
+          "owner": "Rep",
+          "action": "Provide bundled pricing option and implementation timeline",
+          "due_date": "Friday"
+        }
+      ],
+      "personal_details": [
+        "Sarah's daughter just started college"
+      ],
+      "sentiment": "neutral",
+      "next_step": "Provide bundled pricing option and implementation timeline"
+    }
+  ]
+}
